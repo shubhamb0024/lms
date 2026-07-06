@@ -161,3 +161,23 @@ VALUES
 10,
 'Data Structures',
 'img20.jpg');
+
+
+
+CREATE TABLE books(
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    image VARCHAR(255),
+    title VARCHAR(200),
+    description TEXT,
+    price DECIMAL(10,2),
+    status ENUM('Available','Issued'),
+    quantity INT,
+    category VARCHAR(100)
+);
+
+create table users(
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    email VARCHAR(200),
+    password VARCHAR(200),
+    role VARCHAR(50)
+);
