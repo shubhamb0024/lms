@@ -11,19 +11,16 @@ function App() {
     const [userRole, setUserRole] = useState("");
 
     useEffect(() => {
-        // Check if user is logged in on page load
+        // Redirect to dashboard only if user is already logged in
         axios.get("http://localhost:5000/check-session", { withCredentials: true })
             .then((res) => {
                 if (res.data.loggedIn) {
                     setPage("dashboard");
                     setUserRole(res.data.role);
-                } else {
-                    setPage("login");
                 }
             })
             .catch((err) => {
                 console.log(err);
-                setPage("login");
             });
     }, []);
 

@@ -109,9 +109,13 @@ const Login = ({setPage, setUserRole}) => {
             <div className="text-center mt-4">
               <p className="mb-0">
                 Don't have an account?{' '}
-                <a href="/register" className="text-decoration-none fw-bold">
+                <button
+                  type="button"
+                  className="btn btn-link text-decoration-none fw-bold p-0 align-baseline"
+                  onClick={() => setPage("register")}
+                >
                   Register here
-                </a>
+                </button>
               </p>
             </div>
           </form>
